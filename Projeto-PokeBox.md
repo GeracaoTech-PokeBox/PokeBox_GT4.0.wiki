@@ -8,7 +8,7 @@ Aplicação onde treinadores possam gerenciar suas coleções de pokémons e tro
 - boxes de pokemon
 - time de pokemon
 - inventário de itens consumíveis
-- evoulução 
+- evolução 
 
 
 ## Stack
