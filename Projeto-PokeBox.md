@@ -14,7 +14,7 @@ Aplicação onde treinadores possam gerenciar suas coleções de pokémons e tro
 ## Stack
 
 - Node.js
-- MySQL
+- PostgreSQL
 - React
 - Docker Compose
 
